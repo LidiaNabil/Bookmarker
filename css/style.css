@@ -1,0 +1,89 @@
+@font-face {
+    font-family: Pacifico;
+    src: url(../fonts/Pacifico/Pacifico-Regular.ttf);
+}
+
+@font-face {
+    font-family: Righteous;
+    src: url(../fonts/Righteous/Righteous-Regular.ttf);
+}
+
+@font-face {
+    font-family: PT_Sans_Caption;
+    src: url(../fonts/PT_Sans_Caption/PTSansCaption-Bold.ttf);
+}
+
+:root {
+    --light-red: rgb(234, 181, 168);
+}
+
+.light-red {
+    color: var(--light-red);
+}
+
+.bg-light-red {
+    background-color: var(--light-red);
+}
+
+.w-0 {
+    width: 0;
+}
+
+main {
+    #Cover {
+        transition: 1s;
+    }
+    #coverText {
+        font-size: 60px;
+        transition: 0.5s;
+    }
+    h1,
+    .specialFont {
+        font-family: Pacifico;
+    }
+    h1 {
+        width: fit-content;
+        font-size: 50px;
+    }
+    h1::before {
+        content: "";
+        background-color: var(--light-red);
+        width: 100%;
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        top: 70%;
+        z-index: -1;
+        transition: 0.5s;
+    }
+    h1:hover::before {
+        top: 40%;
+    }
+    h4 {
+        font-family: Righteous;
+        background-image: linear-gradient( to right, rgb(242, 28, 28), rgb(0, 187, 255));
+        background-clip: text;
+        color: transparent;
+    }
+    #dot {
+        border-block: dotted rgb(132, 178, 195) 2px;
+    }
+    td button:hover span {
+        display: inline !important;
+    }
+    td button:hover i {
+        display: none;
+    }
+}
+
+body {
+    font-family: PT_Sans_Caption;
+}
+
+@media (min-width: 576px) {
+    main {
+        td button:hover i {
+            display: inline;
+        }
+    }
+}
